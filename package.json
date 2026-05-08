@@ -1,0 +1,20 @@
+{
+  "name": "notes-pwa",
+  "version": "1.0.0",
+  "description": "PWA приложение для заметок",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.5",
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "socket.io": "^4.8.3",
+    "web-push": "^3.6.7"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
